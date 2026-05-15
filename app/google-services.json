@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "818290923351",
+    "project_id": "pz20valovmaximpr23101",
+    "storage_bucket": "pz20valovmaximpr23101.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818290923351:android:8358a674dc045469811012",
+        "android_client_info": {
+          "package_name": "com.example.pz20valovmaximpr23101"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiwbxWpcyNFHnaPpS83ZVogSSYPW4VeEU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
